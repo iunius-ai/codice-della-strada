@@ -1,4 +1,5 @@
 file	unita	normattiva
+allegati/tabella.txt	all_tabella	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285
 articoli/0000-0099/art-0001.txt	art_1	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art1
 articoli/0000-0099/art-0002.txt	art_2	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art2
 articoli/0000-0099/art-0003.txt	art_3	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art3
@@ -125,6 +126,7 @@ articoli/0100-0199/art-0123.txt	art_123	https://www.normattiva.it/uri-res/N2Ls?u
 articoli/0100-0199/art-0124.txt	art_124	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art124
 articoli/0100-0199/art-0125.txt	art_125	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art125
 articoli/0100-0199/art-0126.txt	art_126	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art126
+articoli/0100-0199/art-0126-bis.txt	art_126-bis	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art126bis
 articoli/0100-0199/art-0127.txt	art_127	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art127
 articoli/0100-0199/art-0128.txt	art_128	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art128
 articoli/0100-0199/art-0129.txt	art_129	https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art129
