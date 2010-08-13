@@ -4,6 +4,7 @@ Art. 41
 1. I segnali luminosi si suddividono nelle seguenti categorie:
 a) segnali luminosi di pericolo e di prescrizione;
 b) segnali luminosi di indicazione;
+b-bis) tabelloni luminosi rilevatori della velocita' in tempo reale dei veicoli in transito;
 c) lanterne semaforiche veicolari normali;
 d) lanterne semaforiche veicolari di corsia;
 e) lanterne semaforiche per i veicoli di trasporto pubblico;
