@@ -4,7 +4,7 @@ Art. 175
 1. Le norme del presente articolo e dell'art. 176 si applicano ai veicoli ammessi a circolare sulle autostrade, sulle strade extraurbane principali e su altre strade, individuate con decreto del Ministro delle infrastrutture e dei trasporti, su proposta dell'ente proprietario, e da indicare con apposita segnaletica d'inizio e fine.
 2. E' vietata la circolazione dei seguenti veicoli sulle autostrade e sulle strade di cui al comma 1:
 a) velocipedi, ciclomotori, motocicli di cilindrata inferiore a 150 centimetri cubici se a motore termico e motocarrozzette di cilindrata inferiore a 250 cm(Elevato al Cubo) se a motore termico;
-b) altri motoveicoli di massa a vuoto fino a 400 kg o di massa complessiva fino a 1300 kg;
+b) altri motoveicoli di massa a vuoto fino a 400 kg o di massa complessiva fino a 1300 kg, ad eccezione dei tricicli, di cilindrata non inferiore a 250 cm³ se a motore termico e comunque di potenza non inferiore a 15 kW, destinati al trasporto di persone e con al massimo un passeggero oltre al conducente;
 c) veicoli non muniti di pneumatici;
 d) macchine agricole e macchine operatrici;
 e) veicoli con carico disordinato e non solidamente assicurato o sporgente oltre i limiti consentiti;
