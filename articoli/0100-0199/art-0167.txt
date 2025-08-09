@@ -4,6 +4,9 @@ Art. 167
 1. I veicoli a motore ed i rimorchi non possono superare la massa complessiva indicata sulla carta di circolazione.
 1-bis. Nel rilevamento della massa dei veicoli effettuato con gli strumenti di cui al comma 12 si applica una riduzione pari al 5 per cento del valore misurato, mentre nel caso di utilizzo di strumenti di cui al comma 12-bis si applica una riduzione pari al 10 per cento del valore misurato
 2. Chiunque circola con un veicolo la cui massa complessiva a pieno carico risulta essere superiore a quella indicata nella carta di circolazione, quando detta massa e' superiore a 10 t, e' soggetto alla sanzione amministrativa del pagamento di una somma:
+a) da euro 42 a euro 173, se l'eccedenza non supera 1 t;
+b) da euro 87 a euro 345, se l'eccedenza non supera le 2 t;
+c) da euro 173 a euro 695, se l'eccedenza non supera le 3 t;
 d) da euro 431 a euro 1.734, se l'eccedenza supera le 3 t
 2-bis. I veicoli di cui al comma 2, se ad alimentazione esclusiva o doppia a metano, GPL, elettrica e ibrida e dotati di controllo elettronico della stabilita', possono circolare con una massa complessiva a pieno carico che non superi quella indicata nella carta di circolazione piu' una tonnellata. Si applicano le sanzioni di cui al comma 2
 3. Per i veicoli di massa complessiva a pieno carico non superiore a 10 t, le sanzioni amministrative previste nel comma 2 sono applicabili allorche' l'eccedenza non superi rispettivamente il 5, il 15, il 25 per cento, oppure superi il 25 per cento della massa complessiva

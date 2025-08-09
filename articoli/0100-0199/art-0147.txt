@@ -3,9 +3,13 @@ Art. 147
 
 1. Gli utenti della strada, approssimandosi ad un passaggio a livello, devono usare la massima prudenza al fine di evitare incidenti e devono osservare le segnalazioni indicate nell'art. 44.
 2. Prima di impegnare un passaggio a livello senza barriere o semibarriere e senza i dispositivi di segnalazione luminosa o acustica previsti dall'articolo 44, gli utenti della strada:
+a) nei casi in cui la segnaletica indichi il solo obbligo di dare la precedenza, devono assicurarsi che nessun treno sia in vista e, in caso affermativo, attraversare rapidamente il passaggio a livello; in caso contrario devono fermarsi, prima della linea di arresto discontinua, senza impegnare il passaggio a livello e riprendere la marcia dopo il passaggio del treno;
 b) nei casi in cui la segnaletica indichi l'obbligo di fermarsi e dare la precedenza, devono fermarsi, in ogni caso, prima della linea di arresto continua e attraversare rapidamente il passaggio a livello solo nel caso in cui non vi sia alcun treno in vista
 2-bis. Nel caso di passaggi a livello senza barriere o semibarriere dotati dei dispositivi di segnalazione luminosa o acustica previsti dall'articolo 44, gli utenti della strada devono fermarsi prima della linea di arresto continua qualora tali dispositivi siano in funzione
 3. Gli utenti della strada non devono impegnare o attraversare un passaggio a livello protetto con barriere o semibarriere quando:
+a) le barriere o le semibarriere siano chiuse o in movimento di chiusura;
+b) le barriere o le semibarriere siano in movimento di apertura;
+c) siano in funzione i dispositivi di segnalazione luminosa o acustica previsti dall'articolo 44;
 d) siano in funzione i mezzi sostitutivi delle barriere o semibarriere previsti dal medesimo articolo
 3-bis. Il mancato rispetto di quanto stabilito dai commi 2-bis e 3, nel caso in cui siano presenti i dispositivi di segnalazione luminosa, puo' essere rilevato anche tramite appositi dispositivi per l'accertamento e il rilevamento automatico delle violazioni, approvati od omologati dal Ministero delle infrastrutture e dei trasporti.
 3-ter. L'accertamento delle violazioni delle disposizioni di cui ai commi 2-bis e 3, nel caso in cui siano presenti i dispositivi di segnalazione luminosa, puo' essere effettuato dopo almeno tre secondi dall'entrata in funzione dei medesimi dispositivi
